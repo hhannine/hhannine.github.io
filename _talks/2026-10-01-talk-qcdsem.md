@@ -8,7 +8,7 @@ date: 2026-10-01
 location: "Center of Excellence in Quark Matter, Department of Physics, University of Jyväskylä, Finland"
 ---
 
-[Event page here.](https://indico.global/category/865/)
+[Download slides here.](https://hhannine.github.io/files/CoE_Quark_Matter_seminar_2026_mathematical_IP_PDF_global_analysis.pdf) [Event page here.](https://indico.global/category/865/)
 
 We show that the inference problem of constraining the parton distribution
 functions of the proton from deeply inelastic scattering data can be formulated as a linear
@@ -26,4 +26,4 @@ the spirit of indirect measurement employed in mathematical inverse problems, in
 robust estimation of uncertainties with reduced bias from model parametrization, while
 closely adhering to the established paradigm of perturbative QCD and global analysis.
 
-[Download slides here.](https://hhannine.github.io/files/CoE_Quark_Matter_seminar_2026_mathematical_IP_PDF_global_analysis.pdf)
+

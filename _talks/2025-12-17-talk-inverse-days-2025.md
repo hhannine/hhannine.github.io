@@ -8,7 +8,7 @@ date: 2025-12-17
 location: "University of Helsinki Main Building, Fabianinkatu 33, 00170 Helsinki"
 ---
 
-[Event page here.](https://fips.fi/inverse-days-2025/)
+[Download slides here.](https://hhannine.github.io/files/inversedays2025-Hänninen.pdf) [Event page here.](https://fips.fi/inverse-days-2025/)
 
 We recently showed that the inference of the dipole amplitude from electron–proton deep inelastic
 scattering data can be written into a proper inverse problem. We identified that the problem is
@@ -20,4 +20,4 @@ can help answer open questions about the structure of the proton and the strong 
 by enabling novel, powerful, and robust indirect measurement.
 Based on joint work with A. Kykkänen and H. Schlüter; [https://doi.org/10.1103/7fhf-7fp4](https://doi.org/10.1103/7fhf-7fp4)
 
-[Download slides here.](https://hhannine.github.io/files/inversedays2025-Hänninen.pdf)
+
