@@ -8,7 +8,7 @@ redirect_from:
   - /home/
 ---
 
-![](images/qft-bound-proton.png)
+![](images/shadows-of-proton.png)
 
 ## Research in inverse problems and theoretical particle physics
 
