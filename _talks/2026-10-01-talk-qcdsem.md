@@ -1,7 +1,7 @@
 ---
 title: "Mathematical inverse problem for the world data inference of the parton distribution functions of the proton"
 collection: talks
-type: "Seminar talk"
+type: "Invited seminar"
 permalink: /talks/2026-10-01-talk-qcdsem
 venue: "Center of Excellence in Quark Matter seminar"
 date: 2026-10-01

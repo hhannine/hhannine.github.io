@@ -1,7 +1,7 @@
 ---
 title: "Turning the dipole picture of deep inelastic scattering into a definition for an integral transform"
 collection: talks
-type: "Seminar talk"
+type: "Invited seminar"
 permalink: /talks/2025-11-28-talk-qcdsem
 venue: "Centre of Excellence in Quark Matter seminar series"
 date: 2025-11-28

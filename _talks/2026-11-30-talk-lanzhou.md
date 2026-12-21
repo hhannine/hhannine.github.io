@@ -1,7 +1,7 @@
 ---
 title: "Inference in QCD as mathematical inverse problems"
 collection: talks
-type: "Seminar talk"
+type: "Invited seminar"
 permalink: /talks/2026-11-30-talk-lanzhou
 venue: "Online (Zoom)"
 date: 2026-11-30

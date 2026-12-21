@@ -1,5 +1,5 @@
 ---
-title: "Teaching assistant on Statistical Mechanics"
+title: "Teaching assistant on Statistical Physics"
 collection: teaching
 type: "Course assistant"
 permalink: /teaching/2015-spring-teaching-151617
