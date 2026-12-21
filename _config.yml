@@ -76,8 +76,12 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  preprints:
+    title: 'Preprints'
   manuscripts:
-    title: 'Peer-reviewed Journal Articles'    
+    title: 'Peer-reviewed Journal Articles'
+  science_comms:
+    title: 'Science Communications'
   books:
     title: 'Books'
   thesis:
