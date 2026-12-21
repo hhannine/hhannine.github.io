@@ -241,6 +241,16 @@
 
   li {
     white-space: nowrap;
+
+    @include breakpoint($large) {
+      white-space: normal;
+
+      /* keep wrapped location/employer text aligned after the icon */
+      &.author__desktop {
+        display: flex;
+        align-items: baseline;
+      }
+    }
   }
 
   a {

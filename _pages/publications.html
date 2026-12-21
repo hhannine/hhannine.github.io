@@ -6,11 +6,12 @@ author_profile: true
 ---
 
 {% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.inspirehep}}">iNspire HEP</a> and <a href="{{site.author.googlescholar}}">Google Scholar</a>.</div>
+  <div class="wordwrap">You can also find my articles on <a href="{{site.author.inspirehep}}">INSPIRE-HEP</a> and <a href="{{site.author.googlescholar}}">Google Scholar</a>.</div>
 {% endif %}
 
 {% include base_path %}
 
+<div class="publications-list">
 <!-- New style rendering if publication categories are defined -->
 {% if site.publication_category %}
   {% for category in site.publication_category  %}
@@ -31,6 +32,4 @@ author_profile: true
     {% include archive-single.html %}
   {% endfor %}
 {% endif %}
-
-
-
+</div>

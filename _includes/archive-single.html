@@ -41,18 +41,37 @@
         {% if post.collection == 'teaching' %}
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.collection == 'publications' %}
-          <p>Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
+          {% comment %} Compact entry: authors (own name in bold), source, links. The abstract is on the paper's own page. {% endcomment %}
+          {% if post.citation contains '&quot;' %}
+            {% assign cite_parts = post.citation | split: '&quot;' %}
+            {% assign cite_authors = cite_parts[0] | split: '. (' | first %}
+            {% assign cite_source = cite_parts[2] | strip %}
+            <p class="archive__item-citation">{{ cite_authors | replace: 'H. Hänninen', '<strong>H. Hänninen</strong>' }}<br />{{ cite_source }}</p>
+          {% elsif post.citation %}
+            <p class="archive__item-citation">{{ post.citation | replace: 'H. Hänninen', '<strong>H. Hänninen</strong>' }}</p>
+          {% else %}
+            <p class="archive__item-citation"><i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
+          {% endif %}
+          <p class="archive__item-links">
+            {% if post.doi %}<a href="https://doi.org/{{ post.doi }}">DOI</a> · {% endif %}
+            {% if post.arxiv %}<a href="https://arxiv.org/abs/{{ post.arxiv }}">arXiv</a> · {% endif %}
+            {% if post.paperurl and post.paperurl contains 'jyx.jyu.fi' %}<a href="{{ post.paperurl }}">Full text</a> · {% elsif post.paperurl and post.doi == nil and post.arxiv == nil %}<a href="{{ post.paperurl }}">Paper</a> · {% endif %}
+            {% if post.slidesurl %}<a href="{{ post.slidesurl }}">Slides</a> · {% endif %}
+            <a href="{{ base_path }}{{ post.url }}" rel="permalink">Abstract</a>
+          </p>
         {% elsif post.date %}
          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
         {% endif %}
 
-    {% if post.excerpt and site.read_more != 'enabled' %}
+    {% if post.collection == 'publications' %}
+    {% elsif post.excerpt and site.read_more != 'enabled' %}
     <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</p>
     {% elsif post.excerpt and site.read_more == 'enabled' %}
     <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
     
-    {% if post.citation and post.paperurl and post.slidesurl %}
+    {% if post.collection == 'publications' %}
+    {% elsif post.citation and post.paperurl and post.slidesurl %}
       <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a> | <a href="{{ post.slidesurl }}">Download Slides</a></p>
     {% elsif post.citation and post.paperurl %}
       <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a></p>
