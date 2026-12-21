@@ -32,7 +32,7 @@ author:
 
   # Academic websites
   arxiv            : "https://arxiv.org/search/?searchtype=author&query=H%C3%A4nninen%2C+H"
-  googlescholar    : "https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=ALUCkoXLin9BPO4tfeM-aRF1qM2IHrCodcKuRRROBySqGO2IoW0VE8tYw1EIJjrV6dJUWktFP1quBC_66SmRNXv05c60&user=KLsOD90AAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=KLsOD90AAAAJ"
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0003-2023-1773"
   semantic         : # URL
