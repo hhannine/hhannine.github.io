@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+**[Download the full CV as a PDF](/files/Hanninen_CV.pdf)**
+
 Education
 ======
 * Ph.D. in Theoretical Particle Physics, University of Jyväskylä, 2021
@@ -21,7 +23,7 @@ Work experience
 * 2023--present: Postdoctoral researcher
   * Department of Mathematics and Statistics, University of Jyväskylä
   * Postdoc advisor: Prof. Joonas Ilmavirta
-  * About: We are collaborating on the mathematical theory foundations of the reconstruction approach to the dipole amplitude inference problem.
+  * About: Developing mathematical inverse-problem methods for hadron structure: [parametrization-free reconstruction of the dipole amplitude](https://hhannine.github.io/publication/2025-11-14-article-dipole-reconstruction-ip) from deep inelastic scattering data, an [inverse-problem formulation of the global analysis of the proton PDFs](https://hhannine.github.io/publication/2026-09-10-pdf-ip), and the mathematical theory of these reconstruction problems.
 * 2021--2022  Postdoctoral researcher
   * Department of Physics, University of Jyväskylä
   * About: We finished the work on the [NLO DDIS calculation](https://hhannine.github.io/publication/2022-06-27-article-ddis-nlo), and achieved a breakthrough in [Color Glass Condensate phenomenology with the inclusion of massive quarks](https://hhannine.github.io/publication/2022-11-07-article-nlo-dis-massive).
@@ -48,7 +50,7 @@ Skills
   * High performance and cloud computing
   * Lead development of research software used in peer reviewed articles: [inversedipole](https://github.com/hhannine/inversedipole), [nlobkfitter](https://github.com/hejajama/nlobkfitter).
 * Inverse Problems
-  * Construction of mathematical inverse problems questions in high-energy physics: indirect measurement of the dipole amplitude in the Dipole Picture.
+  * Construction of mathematical inverse problems in high-energy physics: indirect measurement of the dipole amplitude in the Dipole Picture, and of the parton distribution functions of the proton from the world data of deep inelastic scattering.
   * Inverse problems theory on a seismology problem on a manifold; Development of computational algebra software.
 * Programming
   * C & C++
@@ -78,4 +80,4 @@ Teaching
   
 Service and leadership
 ======
-* Supervision of an ongoing undergraduate thesis (JYU, Nov. 2025--)
+* Co-supervisor of a Bachelor's thesis in mathematics, University of Jyväskylä (2025--2026)
