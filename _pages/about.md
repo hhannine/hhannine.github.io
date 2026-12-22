@@ -23,7 +23,7 @@ Experimental measurements give only indirect access to the fundamental structure
 ## Research highlights
 
 **Parametrization-free extraction of the proton's parton distributions**<br>
-I showed that inferring the proton's parton distribution functions (PDFs) from the world data of deep inelastic scattering can be posed as a coupled system of linear integral equations, to be solved by reconstruction rather than by fitting a model ansatz. ([JHEP 2026](https://doi.org/10.1007/JHEP11%282026%29220))
+I showed that inferring the proton's parton distribution functions (PDFs) from the world data of deep inelastic scattering can be posed as a coupled system of linear integral equations, to be solved by reconstruction rather than by fitting a model ansatz. ([JHEP 2026](https://doi.org/10.1007/JHEP11%282026%29220); [plain-language article on Phys.org](https://phys.org/news/2026-12-scan-proton-mathematical-approach-medical.html))
 
 **Reconstruction of the dipole amplitude**<br>
 We wrote the inference of the dipole amplitude from deep inelastic scattering data as a discrete linear inverse problem, analogous to computed tomography, and reconstructed it without a fit parametrization. This also makes it possible to quantify its uncertainties in a more general framework. ([Phys. Rev. D 2025](https://doi.org/10.1103/7fhf-7fp4))
@@ -54,6 +54,8 @@ All publications are listed on the [Publications](/publications/) page.
 
 
 ## Scientific communication
+
+I wrote a plain-language article about the inverse problem for the proton's parton distributions for Phys.org: [*Can we scan the inside of a proton? A mathematical approach inspired by medical imaging*](https://phys.org/news/2026-12-scan-proton-mathematical-approach-medical.html) (December 2026).
 
 I am highly interested in the use of visual media to communicate state-of-the-art research, and explore these ideas in the [blog](/year-archive/) and [portfolio](/portfolio/) sections of these pages.
 

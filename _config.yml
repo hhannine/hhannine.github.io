@@ -80,14 +80,14 @@ publication_category:
     title: 'Preprints'
   manuscripts:
     title: 'Peer-reviewed Journal Articles'
-  science_comms:
-    title: 'Science Communications'
   books:
     title: 'Books'
   thesis:
     title: 'Thesis'
   proceedings:
     title: 'Conference Proceedings'
+  science_comms:
+    title: 'Science Communications'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
